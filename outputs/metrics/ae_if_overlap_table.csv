@@ -1,0 +1,5 @@
+AE_FLAGGED,IF_FLAGGED,Group,Total samples,Actual attacks,Actual benign,TP (OR-mode),FP (OR-mode),TN (OR-mode),FN (OR-mode)
+True,True,"AE=True, IF=True",44736,43990,746,43990,746,0,0
+True,False,"AE=True, IF=False",37593,35281,2312,35281,2312,0,0
+False,True,"AE=False, IF=True",220,86,134,86,134,0,0
+False,False,"AE=False, IF=False",83017,56246,26771,0,0,26771,56246

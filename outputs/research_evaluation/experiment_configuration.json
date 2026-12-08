@@ -1,0 +1,19 @@
+{
+    "calibration_fraction": 0.5,
+    "random_state": 42,
+    "zero_day_families": [
+        "xss",
+        "injection"
+    ],
+    "rf_threshold": 0.29200000000000004,
+    "ae_threshold": -0.0033122707506117875,
+    "rf_ae_threshold": 0.35555232966716077,
+    "if_threshold": -0.1830935569116418,
+    "models": [
+        "Random Forest",
+        "Autoencoder",
+        "RF + AE",
+        "RF + AE + IF",
+        "RF + AE + LSTM"
+    ]
+}

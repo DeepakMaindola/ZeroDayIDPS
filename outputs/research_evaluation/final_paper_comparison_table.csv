@@ -1,0 +1,11 @@
+Model,Evaluation,Accuracy,Precision,Recall,F1,FPR,FNR,Specificity,AUROC
+Random Forest,Known Validation,0.9827,0.9864,0.9926,0.9895,0.0621,0.0074,0.9379,0.9945
+Autoencoder,Known Validation,0.819,0.819,1.0,0.9005,1.0,0.0,0.0,0.6959
+RF + AE,Known Validation,0.9827,0.9869,0.9921,0.9895,0.0597,0.0079,0.9403,0.9947
+RF + AE + IF,Known Validation,0.8422,0.8391,0.999,0.9121,0.8672,0.001,0.1328,0.9923
+Random Forest,Zero-Day,0.8992,0.994,0.8959,0.9424,0.0621,0.1041,0.9379,0.9805
+Autoencoder,Zero-Day,0.92,0.92,1.0,0.9583,1.0,0.0,0.0,0.6033
+RF + AE,Zero-Day,0.8609,0.994,0.854,0.9187,0.0597,0.146,0.9403,0.9811
+Isolation Forest,Zero-Day,0.9198,0.9291,0.9883,0.9578,0.8672,0.0117,0.1328,0.6062
+RF + AE + IF,Zero-Day,0.9227,0.9293,0.9914,0.9593,0.8672,0.0086,0.1328,0.9698
+LSTM (Standalone),Known Validation,0.95,0.9852,0.9583,0.9716,0.1176,0.0417,0.8824,0.9791

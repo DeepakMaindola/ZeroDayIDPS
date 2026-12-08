@@ -1,0 +1,12 @@
+{
+  "AE_THRESHOLD_TUNED": 0.004256085492670536,
+  "IF_CONTAMINATION_TUNED": 0.05,
+  "IF_THRESHOLD_TUNED": 0.011306419638175113,
+  "LSTM_THRESHOLD_TUNED": 0.4,
+  "RF_CONFIDENCE_THRESHOLD_TUNED": 1.0,
+  "RF_CONFIDENCE_GATING_ENABLED": false,
+  "ANOMALY_COMBINATION_MODE": "OR",
+  "RF_THRESHOLD": 0.29200000000000004,
+  "final_selected_configuration": "RF + AE",
+  "final_selection_reason": "Recall>=0.95 constraint satisfied; chose lowest FPR, tie-broken by F1/Recall/Accuracy"
+}

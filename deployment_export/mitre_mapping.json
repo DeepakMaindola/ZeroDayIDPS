@@ -1,0 +1,62 @@
+{
+  "DDoS": {
+    "technique_id": "T1498",
+    "technique_name": "Network Denial of Service",
+    "tactic": "Impact",
+    "evidence": "High packet/byte volume, many source IPs to one destination"
+  },
+  "DoS": {
+    "technique_id": "T1499",
+    "technique_name": "Endpoint Denial of Service",
+    "tactic": "Impact",
+    "evidence": "Sustained high-volume flow to a single service/port"
+  },
+  "Reconnaissance": {
+    "technique_id": "T1046",
+    "technique_name": "Network Service Scanning",
+    "tactic": "Discovery",
+    "evidence": "Sequential port/host probing patterns"
+  },
+  "Scanning": {
+    "technique_id": "T1046",
+    "technique_name": "Network Service Scanning",
+    "tactic": "Discovery",
+    "evidence": "Sequential port/host probing patterns"
+  },
+  "Brute Force": {
+    "technique_id": "T1110",
+    "technique_name": "Brute Force",
+    "tactic": "Credential Access",
+    "evidence": "Repeated auth-service connections, short flow durations"
+  },
+  "Injection": {
+    "technique_id": "T1190",
+    "technique_name": "Exploit Public-Facing Application",
+    "tactic": "Initial Access",
+    "evidence": "Anomalous payload size/pattern to web service ports \u2014 REQUIRES payload/host-level evidence to confirm"
+  },
+  "XSS": {
+    "technique_id": "T1189",
+    "technique_name": "Drive-by Compromise",
+    "tactic": "Initial Access",
+    "evidence": "Requires HTTP payload/host-level evidence not present in NetFlow features"
+  },
+  "Infiltration": {
+    "technique_id": "T1190",
+    "technique_name": "Exploit Public-Facing Application",
+    "tactic": "Initial Access",
+    "evidence": "Requires host/endpoint evidence to confirm exact vector"
+  },
+  "Ransomware": {
+    "technique_id": "T1486",
+    "technique_name": "Data Encrypted for Impact",
+    "tactic": "Impact",
+    "evidence": "Requires host-level evidence (file system activity); network flow alone gives only weak circumstantial signal"
+  },
+  "Backdoor": {
+    "technique_id": "T1071",
+    "technique_name": "Application Layer Protocol",
+    "tactic": "Command and Control",
+    "evidence": "Periodic beacon-like outbound flows to a fixed destination"
+  }
+}

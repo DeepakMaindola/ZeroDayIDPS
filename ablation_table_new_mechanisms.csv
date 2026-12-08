@@ -1,0 +1,5 @@
+Mechanism_Stack,Escalates_on_repeat_evidence,Sees_concept_drift,Uses_attack_memory,Adaptive_runtime_threshold,Escalation_monotonicity(scenario1)
+L0: base closed-loop IPS,False,False,False,False,1.0
+L1: + reliability/risk engine,partial (path reliability only),False,False,False,1.0
+L2: + fingerprint/stability/attack-memory,True,False,True,False,1.0
+L3: + concept drift/adaptive threshold/temporal escalation (FULL),True,True,True,True,1.0

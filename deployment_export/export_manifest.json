@@ -1,0 +1,25 @@
+{
+  "basis": "Section 30 selection rule (Recall constraint -> lowest FPR -> higher F1 -> higher Recall -> Accuracy) applied to master_evaluation_matrix.",
+  "components": {
+    "rf": true,
+    "ae": true,
+    "lstm": true,
+    "isolation_forest": false
+  },
+  "files": [
+    "preprocessor.joblib",
+    "autoencoder.pt",
+    "ae_threshold.json",
+    "ae_feature_weights.npy",
+    "random_forest.joblib",
+    "lstm.pt",
+    "attack_memory.joblib",
+    "drift_baseline.json",
+    "config.json",
+    "family_classifier.joblib",
+    "feature_metadata.json",
+    "mitre_mapping.json",
+    "drift_baseline_matrix.npy",
+    "evaluation_metrics.json"
+  ]
+}

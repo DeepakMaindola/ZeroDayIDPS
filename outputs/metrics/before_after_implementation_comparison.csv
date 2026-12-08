@@ -1,0 +1,9 @@
+Metric,Before (Original),After (Updated),Change
+Accuracy,0.957177,0.964443,0.007266
+Precision,0.957332,0.964619,0.007287
+Recall,0.991925,0.993009,0.001084
+F1,0.974321,0.978608,0.004287
+FPR,0.20008,0.164837,-0.035243
+FNR,0.008075,0.006991,-0.001084
+Specificity,0.79992,0.835163,0.035243
+AUROC,N/A (single class in evaluation set),N/A (single class in evaluation set),N/A

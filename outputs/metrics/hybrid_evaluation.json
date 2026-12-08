@@ -1,0 +1,40 @@
+{
+  "zero_day_holdout": {
+    "n_rows_evaluated": 5000,
+    "status_counts": {
+      "SUSPICIOUS_UNVERIFIED": 3144,
+      "KNOWN_ATTACK": 438,
+      "NORMAL": 488,
+      "ZERO_DAY": 872,
+      "UNCERTAIN_KNOWN": 58
+    },
+    "rows_with_lstm_context_in_full_df": 71894,
+    "rows_with_lstm_context_evaluated": 1016,
+    "zero_day_catch_rate_ae_or_lstm": 0.8908,
+    "zero_day_lstm_confirmed_rate": 0.1744,
+    "zero_day_missed_rate": 0.10919999999999996,
+    "note": "catch_rate = flagged by ANY of: AE-anomalous, Isolation-Forest-anomalous (when if_model is supplied), or a confident RF+AE KNOWN_ATTACK call that never tripped the anomaly threshold at all. The LSTM never subtracts catches, it only promotes an already-flagged row from SUSPICIOUS_UNVERIFIED to the more specific ZERO_DAY label using real session context. lstm_confirmed_rate = the subset the LSTM specifically verified as ZERO_DAY."
+  },
+  "known_validation": {
+    "n_rows_evaluated": 5000,
+    "status_counts": {
+      "SUSPICIOUS_UNVERIFIED": 4177,
+      "KNOWN_ATTACK": 532,
+      "NORMAL": 265,
+      "ZERO_DAY": 24,
+      "UNCERTAIN_KNOWN": 2
+    },
+    "rows_with_lstm_context_in_full_df": 1560,
+    "rows_with_lstm_context_evaluated": 30,
+    "benign_false_alarm_rate": 0.7205387205387206,
+    "known_attack_flagged_rate": 0.9961061085422244
+  },
+  "lstm_standalone": {
+    "n_sequences": 1560,
+    "accuracy": 0.9455128205128205,
+    "precision": 0.9939439818319455,
+    "recall": 0.9446043165467626,
+    "f1": 0.9686462559940981,
+    "auroc": 0.9815700380871772
+  }
+}

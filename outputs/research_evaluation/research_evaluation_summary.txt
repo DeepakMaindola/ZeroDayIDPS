@@ -1,0 +1,57 @@
+Research-Grade Evaluation Summary
+============================================================
+
+Calibration samples: 165,565
+Final validation samples: 165,566
+Zero-day attack samples: 344,345
+Zero-day benign samples: 29,963
+
+RF threshold: 0.292000
+AE threshold: -0.003312
+RF+AE threshold: 0.355552
+IF threshold: -0.183094
+
+Zero-Day Results
+------------------------------------------------------------
+
+Random Forest
+Recall    : 0.895860
+Precision : 0.994000
+F1        : 0.942382
+FPR       : 0.062143
+AUROC     : 0.980484
+
+Autoencoder
+Recall    : 1.000000
+Precision : 0.919951
+F1        : 0.958307
+FPR       : 1.000000
+AUROC     : 0.603268
+
+RF + AE
+Recall    : 0.854027
+Precision : 0.993953
+F1        : 0.918693
+FPR       : 0.059707
+AUROC     : 0.981064
+
+Isolation Forest
+Recall    : 0.988291
+Precision : 0.929063
+F1        : 0.957762
+FPR       : 0.867203
+AUROC     : 0.606228
+
+RF + AE + IF
+Recall    : 0.991418
+Precision : 0.929268
+F1        : 0.959338
+FPR       : 0.867236
+AUROC     : 0.969816
+
+RF + AE + LSTM (cached)
+Recall    : 0.754008
+Precision : N/A
+F1        : 0.846313
+FPR       : 0.157931
+AUROC     : 0.994486

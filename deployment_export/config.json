@@ -1,0 +1,82 @@
+{
+  "DATA_PATH": "NF-UQ-NIDS-V2.parquet",
+  "MODELS_DIR": "./models",
+  "OUTPUTS_DIR": "./outputs",
+  "METRICS_DIR": "./outputs/metrics",
+  "PLOTS_DIR": "./outputs/plots",
+  "PREDICTIONS_DIR": "./outputs/predictions",
+  "MITRE_DIR": "./outputs/mitre",
+  "RANDOM_STATE": 42,
+  "BATCH_SIZE": 100000,
+  "CANDIDATE_LABEL_COLUMNS": [
+    "Label",
+    "label"
+  ],
+  "CANDIDATE_ATTACK_CLASS_COLUMNS": [
+    "Attack",
+    "attack"
+  ],
+  "LABEL_COLUMN": "Label",
+  "ATTACK_CLASS_COLUMN": "Attack",
+  "ID_COLUMNS": [
+    "IPV4_SRC_ADDR",
+    "IPV4_DST_ADDR",
+    "L4_SRC_PORT",
+    "L4_DST_PORT",
+    "Dataset"
+  ],
+  "ZERO_DAY_ATTACKS": [
+    "xss",
+    "injection"
+  ],
+  "TRAIN_SAMPLE_SIZE": 2000000,
+  "VALIDATION_SAMPLE_SIZE": 400000,
+  "MAX_ROWS_PER_CLASS": 300000,
+  "AE_HIDDEN_DIMS": [
+    64,
+    32
+  ],
+  "AE_LATENT_DIM": 16,
+  "AE_EPOCHS": 40,
+  "AE_BATCH_SIZE": 2048,
+  "AE_LEARNING_RATE": 0.001,
+  "AE_EARLY_STOPPING_PATIENCE": 5,
+  "AE_THRESHOLD_PERCENTILE": 97.0,
+  "RF_N_ESTIMATORS": 300,
+  "RF_MAX_DEPTH": 25,
+  "RF_MIN_SAMPLES_SPLIT": 4,
+  "RF_MIN_SAMPLES_LEAF": 2,
+  "RF_MAX_FEATURES": "sqrt",
+  "RF_CLASS_WEIGHT": "balanced_subsample",
+  "RF_N_JOBS": -1,
+  "IF_N_ESTIMATORS": 200,
+  "IF_CONTAMINATION": "auto",
+  "IF_MAX_SAMPLES": 100000,
+  "LSTM_SEQUENCE_LENGTH": 10,
+  "LSTM_HIDDEN_SIZE": 64,
+  "LSTM_LAYERS": 2,
+  "LSTM_DROPOUT": 0.3,
+  "LSTM_EPOCHS": 20,
+  "LSTM_BATCH_SIZE": 256,
+  "LSTM_LEARNING_RATE": 0.001,
+  "LSTM_SESSION_KEY_COLUMNS": [
+    "L4_SRC_PORT",
+    "L4_DST_PORT"
+  ],
+  "LSTM_ORDER_COLUMN_CANDIDATES": [
+    "FLOW_START_MILLISECONDS",
+    "Timestamp"
+  ],
+  "LSTM_SEQUENCE_STRIDE": 5,
+  "RF_CONFIDENCE_THRESHOLD": 0.6699262909329196,
+  "LSTM_ZERO_DAY_THRESHOLD": 0.525,
+  "RF_DECISION_THRESHOLD": 0.6699262909329196,
+  "RF_TARGET_RECALL": 0.95,
+  "ENABLE_ADAPTIVE_THRESHOLD": true,
+  "AE_THRESHOLD_MIN_PERCENTILE": 90.0,
+  "IF_THRESHOLD_PERCENTILE": 97.0,
+  "ENABLE_IF_FUSION": true,
+  "AE_DENOISING_NOISE_STD": 0.05,
+  "AE_USE_FEATURE_WEIGHTING": true,
+  "DEVICE": "cpu"
+}

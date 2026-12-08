@@ -1,0 +1,2 @@
+model,dataset,label_column,attack_class_column,train_samples,val_samples,zero_day_samples,held_out_families,zero_day_ae_only_recall,ae_threshold,zero_day_hybrid_catch_rate,zero_day_lstm_confirmed_rate,benign_false_alarm_rate,full_stream_rows_evaluated,full_stream_roc_auc,rf_ae_val_accuracy,rf_ae_val_f1_macro
+RF+AE+LSTM Hybrid,NF-UQ-NIDS-V2,Label,Attack,1324524,331131,344345,"xss,injection",0.13889268030608837,0.00434501888230443,0.7792,0.0502,0.19977553310886645,62672013,0.9978580376848075,0.982130939114731,0.9696934451344628

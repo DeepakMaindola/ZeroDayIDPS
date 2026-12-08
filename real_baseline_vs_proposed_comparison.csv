@@ -1,0 +1,3 @@
+System,Data,Model,Accuracy,Precision,Recall,F1,FPR,FNR,Specificity,AUROC,TP,TN,FP,FN,Total,N_Benign,N_Attack,Metric_Status
+BASELINE_SYSTEM,REAL held-out evaluation set (X_eval / y_eval from this kernel's driver run),BASELINE_SYSTEM,0.819027,0.819027,1.0,0.900511,1.0,0.0,0.0,N/A (single class in evaluation set),135603,0,29963,0,165566,29963,135603,UNDEFINED (no positive/negative samples)
+PROPOSED_ADAPTIVE_SYSTEM,REAL held-out evaluation set (X_eval / y_eval from this kernel's driver run),PROPOSED_ADAPTIVE_SYSTEM,0.819027,0.819027,1.0,0.900511,1.0,0.0,0.0,N/A (single class in evaluation set),135603,0,29963,0,165566,29963,135603,UNDEFINED (no positive/negative samples)

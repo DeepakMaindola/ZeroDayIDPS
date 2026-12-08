@@ -1,0 +1,6 @@
+{
+  "auroc": 0.6173171243175684,
+  "auprc": 0.8909725497802374,
+  "configured_percentile": 97.0,
+  "configured_threshold": 0.00434501888230443
+}

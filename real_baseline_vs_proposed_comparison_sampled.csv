@@ -1,0 +1,3 @@
+System,Data,Model,Accuracy,Precision,Recall,F1,FPR,FNR,Specificity,AUROC,TP,TN,FP,FN,Total,N_Benign,N_Attack,Metric_Status
+BASELINE_SYSTEM,Random sample of 60000 rows from real X_eval,BASELINE_SYSTEM,0.81965,0.81965,1.0,0.900888,1.0,0.0,0.0,N/A (single class in evaluation set),49179,0,10821,0,60000,10821,49179,UNDEFINED (no positive/negative samples)
+PROPOSED_ADAPTIVE_SYSTEM,Random sample of 60000 rows from real X_eval,PROPOSED_ADAPTIVE_SYSTEM,0.81965,0.81965,1.0,0.900888,1.0,0.0,0.0,N/A (single class in evaluation set),49179,0,10821,0,60000,10821,49179,UNDEFINED (no positive/negative samples)

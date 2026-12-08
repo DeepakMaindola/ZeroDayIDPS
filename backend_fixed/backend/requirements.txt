@@ -1,0 +1,20 @@
+# Core backend
+flask==3.0.3
+flask-cors==4.0.1
+
+# Existing IDPS dependencies (same libraries the notebook already uses)
+pandas==2.2.2
+numpy==1.26.4
+scikit-learn==1.4.2
+torch==2.3.1
+joblib==1.4.2
+shap==0.45.1
+
+# Live capture (Windows + Npcap; install Npcap separately from https://npcap.com/
+# with "WinPcap API-compatible mode" checked)
+scapy==2.5.0
+
+# IPS enforcement (ips_enforcer.py) uses only the Python standard library
+# (subprocess -> netsh advfirewall, ipaddress, ctypes for the admin-rights
+# check) -- no extra package needed. The Flask process must be started as
+# Administrator on Windows for Windows Firewall rule changes to succeed.

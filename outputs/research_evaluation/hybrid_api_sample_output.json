@@ -1,0 +1,312 @@
+[
+  {
+    "request_id": "demo-row-28459",
+    "status": "SUSPICIOUS_UNVERIFIED",
+    "is_attack": true,
+    "confidence": 8.733814001771261,
+    "final_decision": "anomalous_needs_review",
+    "components": {
+      "random_forest": {
+        "used": false,
+        "probability": null,
+        "predicted_class": null
+      },
+      "autoencoder": {
+        "reconstruction_error": 0.02561647817492485,
+        "threshold": -0.0033122707506117875,
+        "flagged": true
+      },
+      "isolation_forest": {
+        "score": -0.07773084452096313,
+        "threshold": -0.1830935569116418,
+        "flagged": true
+      },
+      "lstm": {
+        "used": false,
+        "probability": null,
+        "threshold": 0.525,
+        "session_context_available": false
+      }
+    },
+    "explanation_shap": null
+  },
+  {
+    "request_id": "demo-row-256274",
+    "status": "SUSPICIOUS_UNVERIFIED",
+    "is_attack": true,
+    "confidence": 2.4564978591767463,
+    "final_decision": "anomalous_needs_review",
+    "components": {
+      "random_forest": {
+        "used": false,
+        "probability": null,
+        "predicted_class": null
+      },
+      "autoencoder": {
+        "reconstruction_error": 0.004824313800781965,
+        "threshold": -0.0033122707506117875,
+        "flagged": true
+      },
+      "isolation_forest": {
+        "score": -0.13535599877581395,
+        "threshold": -0.1830935569116418,
+        "flagged": true
+      },
+      "lstm": {
+        "used": false,
+        "probability": null,
+        "threshold": 0.525,
+        "session_context_available": false
+      }
+    },
+    "explanation_shap": null
+  },
+  {
+    "request_id": "demo-row-29552",
+    "status": "SUSPICIOUS_UNVERIFIED",
+    "is_attack": true,
+    "confidence": 27.16608733272078,
+    "final_decision": "anomalous_needs_review",
+    "components": {
+      "random_forest": {
+        "used": false,
+        "probability": null,
+        "predicted_class": null
+      },
+      "autoencoder": {
+        "reconstruction_error": 0.08666913956403732,
+        "threshold": -0.0033122707506117875,
+        "flagged": true
+      },
+      "isolation_forest": {
+        "score": -0.021497813450247205,
+        "threshold": -0.1830935569116418,
+        "flagged": true
+      },
+      "lstm": {
+        "used": false,
+        "probability": null,
+        "threshold": 0.525,
+        "session_context_available": false
+      }
+    },
+    "explanation_shap": null
+  },
+  {
+    "request_id": "demo-row-216744",
+    "status": "SUSPICIOUS_UNVERIFIED",
+    "is_attack": true,
+    "confidence": 1.0193581560411284,
+    "final_decision": "anomalous_needs_review",
+    "components": {
+      "random_forest": {
+        "used": false,
+        "probability": null,
+        "predicted_class": null
+      },
+      "autoencoder": {
+        "reconstruction_error": 6.411943468265235e-05,
+        "threshold": -0.0033122707506117875,
+        "flagged": true
+      },
+      "isolation_forest": {
+        "score": -0.18275280831052776,
+        "threshold": -0.1830935569116418,
+        "flagged": true
+      },
+      "lstm": {
+        "used": false,
+        "probability": null,
+        "threshold": 0.525,
+        "session_context_available": false
+      }
+    },
+    "explanation_shap": null
+  },
+  {
+    "request_id": "demo-row-145323",
+    "status": "SUSPICIOUS_UNVERIFIED",
+    "is_attack": true,
+    "confidence": 12.936244812406457,
+    "final_decision": "anomalous_needs_review",
+    "components": {
+      "random_forest": {
+        "used": false,
+        "probability": null,
+        "predicted_class": null
+      },
+      "autoencoder": {
+        "reconstruction_error": 0.03953606262803078,
+        "threshold": -0.0033122707506117875,
+        "flagged": true
+      },
+      "isolation_forest": {
+        "score": -0.10380439452426704,
+        "threshold": -0.1830935569116418,
+        "flagged": true
+      },
+      "lstm": {
+        "used": false,
+        "probability": null,
+        "threshold": 0.525,
+        "session_context_available": false
+      }
+    },
+    "explanation_shap": null
+  },
+  {
+    "request_id": "demo-row-143382",
+    "status": "SUSPICIOUS_UNVERIFIED",
+    "is_attack": true,
+    "confidence": 2.6036124888868715,
+    "final_decision": "anomalous_needs_review",
+    "components": {
+      "random_forest": {
+        "used": false,
+        "probability": null,
+        "predicted_class": null
+      },
+      "autoencoder": {
+        "reconstruction_error": 0.005311597138643265,
+        "threshold": -0.0033122707506117875,
+        "flagged": true
+      },
+      "isolation_forest": {
+        "score": -0.15217173086054991,
+        "threshold": -0.1830935569116418,
+        "flagged": true
+      },
+      "lstm": {
+        "used": false,
+        "probability": null,
+        "threshold": 0.525,
+        "session_context_available": false
+      }
+    },
+    "explanation_shap": null
+  },
+  {
+    "request_id": "demo-row-230918",
+    "status": "SUSPICIOUS_UNVERIFIED",
+    "is_attack": true,
+    "confidence": 32.370847788746914,
+    "final_decision": "anomalous_needs_review",
+    "components": {
+      "random_forest": {
+        "used": false,
+        "probability": null,
+        "predicted_class": null
+      },
+      "autoencoder": {
+        "reconstruction_error": 0.1039087101817131,
+        "threshold": -0.0033122707506117875,
+        "flagged": true
+      },
+      "isolation_forest": {
+        "score": -0.08756437841549408,
+        "threshold": -0.1830935569116418,
+        "flagged": true
+      },
+      "lstm": {
+        "used": false,
+        "probability": null,
+        "threshold": 0.525,
+        "session_context_available": false
+      }
+    },
+    "explanation_shap": null
+  },
+  {
+    "request_id": "demo-row-31185",
+    "status": "SUSPICIOUS_UNVERIFIED",
+    "is_attack": true,
+    "confidence": 1.0193581560411284,
+    "final_decision": "anomalous_needs_review",
+    "components": {
+      "random_forest": {
+        "used": false,
+        "probability": null,
+        "predicted_class": null
+      },
+      "autoencoder": {
+        "reconstruction_error": 6.411943468265235e-05,
+        "threshold": -0.0033122707506117875,
+        "flagged": true
+      },
+      "isolation_forest": {
+        "score": -0.18275280831052776,
+        "threshold": -0.1830935569116418,
+        "flagged": true
+      },
+      "lstm": {
+        "used": false,
+        "probability": null,
+        "threshold": 0.525,
+        "session_context_available": false
+      }
+    },
+    "explanation_shap": null
+  },
+  {
+    "request_id": "demo-row-66712",
+    "status": "SUSPICIOUS_UNVERIFIED",
+    "is_attack": true,
+    "confidence": 2.60361150477952,
+    "final_decision": "anomalous_needs_review",
+    "components": {
+      "random_forest": {
+        "used": false,
+        "probability": null,
+        "predicted_class": null
+      },
+      "autoencoder": {
+        "reconstruction_error": 0.005311593879014254,
+        "threshold": -0.0033122707506117875,
+        "flagged": true
+      },
+      "isolation_forest": {
+        "score": -0.15217173086054991,
+        "threshold": -0.1830935569116418,
+        "flagged": true
+      },
+      "lstm": {
+        "used": false,
+        "probability": null,
+        "threshold": 0.525,
+        "session_context_available": false
+      }
+    },
+    "explanation_shap": null
+  },
+  {
+    "request_id": "demo-row-284304",
+    "status": "SUSPICIOUS_UNVERIFIED",
+    "is_attack": true,
+    "confidence": 4.479640232470954,
+    "final_decision": "anomalous_needs_review",
+    "components": {
+      "random_forest": {
+        "used": false,
+        "probability": null,
+        "predicted_class": null
+      },
+      "autoencoder": {
+        "reconstruction_error": 0.01152550708502531,
+        "threshold": -0.0033122707506117875,
+        "flagged": true
+      },
+      "isolation_forest": {
+        "score": -0.12208825139148466,
+        "threshold": -0.1830935569116418,
+        "flagged": true
+      },
+      "lstm": {
+        "used": false,
+        "probability": null,
+        "threshold": 0.525,
+        "session_context_available": false
+      }
+    },
+    "explanation_shap": null
+  }
+]
